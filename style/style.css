@@ -115,7 +115,7 @@ nav {
   text-transform: capitalize;
 }
 
-.ho1_st {
+.ho2_st {
   margin: 20px 0px 100px 0px;
   font-size: 13px;
   text-align: center;
@@ -287,6 +287,277 @@ nav {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.ip_sct {
+  height: 140vh;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  padding: 0px 85px;
+  width: 100%;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url("/images/bg-pool.avif");
+  background-attachment: fixed;
+}
+
+.pool_img {
+  height: 100%;
+  width: 100%;
+}
+
+.ip_text {
+  border: 2px solid #b35c41;
+  padding: 70px 20px;
+  width: 57%;
+  background-color: #0000009a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ipt_icons {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-bottom: 60px;
+}
+
+.ipt_icon {
+  background-color: #cb8670;
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  margin: auto;
+}
+
+.ipt_icons p {
+  margin-top: 20px;
+  color: #fff;
+  text-align: center;
+}
+
+.ipt_btn {
+  padding: 10px;
+  background-color: #b35c41;
+  border: none;
+  margin-top: 50px;
+}
+
+.ip_mt {
+  color: white;
+  text-align: center;
+  margin-top: 30px;
+  font-size: 45px;
+}
+
+.ip_tt_hldr {
+  margin-bottom: 50px;
+}
+
+.ip_st {
+  color: white;
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* .crs_cards{
+  background-image: url(/images/crs_1.avif);
+  background-repeat: no-repeat;
+  background-size: contain;
+} */
+
+.cr_sct {
+  width: 100%;
+  padding: 100px 80px;
+}
+
+.crs_mtexts {
+  text-align: center;
+  align-items: center;
+}
+
+.crs_mt1 {
+  font-size: 42px;
+  font-weight: 500;
+  margin: 40px 0px 20px 0px;
+  color: #363636;
+}
+
+.crs_st2 {
+  width: 53%;
+  color: #606060;
+  margin: auto;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.crs_items {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+  padding-top: 50px;
+}
+
+.crs_card {
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+
+.ci_images {
+  height: 500px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.i_images {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.crs_p{
+  background-color: #000000;
+  color: #fff;
+  border: 2px solid #cb8670;
+  padding: 10px 15px 10px 15px;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  left: 50%;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.crs_texts {
+  border: 2px solid #cb8670;
+  background-color: #000000bd;
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+.crs_texts:hover {
+  background-color: #000000;
+  transition: 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.crs_text_hldr {
+  position: absolute;
+  display: flex;
+  align-items: end;
+  justify-content: end;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  padding: 20px;
+}
+
+.crs_mt {
+  font-size: 25px;
+  padding: 10px 0px 10px 0px;
+}
+
+.crs_st {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 2; padding-bottom: 10px;
+}
+
+.contact_info{
+  display: flex;
+  align-items: start;
+}
+
+.ci_left{
+  width: 50%;
+}
+
+.ci_left_hldr{
+  background-color: #EEF0F2;
+  padding: 100px 0px 100px 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.cil_text{
+  color: #000;
+  align-items: center;
+  font-size: 14px;
+}
+
+.cil_btns{
+  padding-top: 30px;
+  display: flex;
+}
+
+.cil_btn1{
+  padding: 10px 16px;
+  background-color: #b35c41;
+  border: none;
+  color: white;
+  font-size: 14px;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.cil_btn2{
+  padding: 10px 16px;
+  background-color: transparent;
+  border: none;
+  color: #B35C41;
+  font-size: 14px;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.ci_right{
+  width: 50%;
+  padding: 100px;
+}
+
+.cir_mt{
+  font-size: 50px;
+  padding-top: 30px;
+}
+
+.cir_st{
+  font-size: 14px;
+  width: 90%;
+  line-height: 2;
+  color: #363636;
+}
+
+.cir_mt2{
+  padding-top: 50px;
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.cir_st2{
+  padding-top: 20px;
+  font-size: 14px;
+}
+
+.cir_sst{
+  padding-top: 20px;
+  font-size: 13px;
+}
+
+.line_left {
+  width: 100px;
+  height: 2px;
+  background-color: #bf7e69;
 }
 
 /* FOOTER */
